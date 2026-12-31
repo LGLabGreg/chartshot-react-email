@@ -1,4 +1,4 @@
-import { Charts, type ChartSpec } from "@lglab/chartshot";
+import { Charts, type ChartSpec } from "chartshot";
 
 const secretKey = process.env.CHARTSHOT_SECRET_KEY;
 const publicId = process.env.CHARTSHOT_PUBLIC_ID;

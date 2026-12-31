@@ -1,5 +1,5 @@
-import type { ChartSpec } from "@lglab/chartshot";
-import { ChartImage } from "@lglab/chartshot/react";
+import type { ChartSpec } from "chartshot";
+import { ChartImage } from "chartshot/react";
 import { Img } from "react-email";
 import { charts, keylessUrl } from "./charts";
 
